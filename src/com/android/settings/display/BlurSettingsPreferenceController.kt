@@ -47,7 +47,7 @@ class BlurSettingsPreferenceController(
             val radius = Settings.Secure.getFloat(
                 mContext.contentResolver,
                 "system_blur_radius",
-                34f
+                4.5f
             )
             val percent = (radius / MAX_BLUR_RADIUS * 100).roundToInt()
             return "On ($percent%)"
